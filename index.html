@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Instituto Mosaico Social — Esporte, Educação e Apoio Psicossocial.">
+<title>Instituto Mosaico Social</title>
+<style>
+:root{--red:#e5232d;--yellow:#ffc928;--black:#090909;--ink:#171717;--muted:#626262;--paper:#fff;--line:#e8e8e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.55}
+header{background:var(--black);color:#fff;border-bottom:4px solid var(--red);position:sticky;top:0;z-index:5}
+.nav{max-width:1160px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900}.brand img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--red)}
+.brand small{display:block;color:var(--yellow);font-size:11px;letter-spacing:1px}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}nav a:hover{color:var(--yellow)}
+nav .portal{background:var(--red);padding:10px 14px;border-radius:7px;font-weight:800}
+.hero{background:linear-gradient(110deg,#080808 0%,#151515 55%,#282020 100%);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;right:-90px;top:-120px;width:520px;height:520px;border-radius:50%;background:conic-gradient(#e5232d,#ffc928,#16a5e8,#27a34a,#a33bc4,#e5232d);opacity:.20;filter:blur(4px)}
+.hero-inner{max-width:1160px;margin:auto;padding:76px 22px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;position:relative;z-index:1}
+.kicker{color:var(--yellow);font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(38px,5.2vw,64px);line-height:1.02;margin:14px 0 18px;text-transform:uppercase;max-width:680px}
+h1 span{color:var(--yellow)}.hero p{font-size:19px;color:#e8e8e8;max-width:600px}
+.hero-art{position:relative;min-height:330px;display:grid;place-items:center}
+.hero-art img{width:min(82%,360px);border-radius:50%;border:5px solid var(--red);box-shadow:0 0 0 8px #ffffff20,0 24px 70px #000}
+.mosaic-strip{position:absolute;inset:5% 0;z-index:-1;background:linear-gradient(135deg,transparent 0 10%,#e5232d 10% 17%,transparent 17% 27%,#ffc928 27% 34%,transparent 34% 45%,#168bd2 45% 52%,transparent 52% 63%,#249b57 63% 70%,transparent 70% 80%,#9c42b5 80% 87%,transparent 87%);transform:skewY(-9deg);opacity:.9}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:13px 19px;border-radius:8px;text-decoration:none;font-weight:900}.red{background:var(--red);color:#fff}.outline{border:1px solid #aaa;color:#fff}
+section{padding:66px 22px}.wrap{max-width:1160px;margin:auto}h2{font-size:clamp(29px,3.5vw,42px);line-height:1.12;margin:0 0 14px}.lead{font-size:18px;color:var(--muted);max-width:780px}
+.pillars{background:#101010;color:#fff}.pillars .lead{color:#ddd}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}.card{border:1px solid #393939;background:#1b1b1b;border-radius:14px;padding:22px}.card .ico{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:var(--red)}.card:nth-child(2) .ico{background:var(--yellow);color:#111}.card:nth-child(3) .ico{background:#168bd2}.card:nth-child(4) .ico{background:#8738b7}.card h3{margin:12px 0 5px}.card p{color:#ddd;margin:0}
+.inclusion{background:#fafafa}.mosaic-band{height:10px;background:linear-gradient(90deg,#e5232d 0 17%,#ffc928 17% 34%,#168bd2 34% 51%,#249b57 51% 68%,#8738b7 68% 85%,#ef7b27 85%)}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.group{padding:20px;border-radius:12px;background:#fff;border:1px solid var(--line)}.group strong{display:block;margin-bottom:5px}.group p{margin:0;color:var(--muted)}
+.student{background:#fff5dc;border-top:1px solid #f0dfae;border-bottom:1px solid #f0dfae}.student-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.portal-box{background:white;border:1px solid #e9d7a5;border-radius:16px;padding:22px;box-shadow:0 12px 30px #5c430b10}.portal-row{padding:12px 0;border-bottom:1px solid #eee;display:flex;gap:12px}.portal-row:last-child{border:0}.portal-row b{display:block}.portal-row small{color:var(--muted)}
+.notice{font-size:13px;color:#725b1e;background:#fff0c2;border-radius:8px;padding:12px;margin-top:14px}
+.cta{background:#111;color:white}.cta .lead{color:#ddd}
+footer{background:#050505;color:#ddd;border-top:4px solid var(--red);padding:32px 22px}.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.yellow{color:var(--yellow);font-weight:800}
+@media(max-width:800px){.hero-inner,.student-grid{grid-template-columns:1fr}.hero-art{min-height:260px}.hero-art img{width:230px}.cards{grid-template-columns:repeat(2,1fr)}.groups{grid-template-columns:1fr}nav{gap:10px}nav a{font-size:12px}.brand span{font-size:13px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.nav{align-items:flex-start}.brand img{width:46px;height:46px}.hero-inner{padding:52px 20px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="brand"><img src="logo-instituto-mosaico.jpg" alt="Logo do Instituto Mosaico Social"><span>INSTITUTO MOSAICO SOCIAL<small>ESPORTE • EDUCAÇÃO • APOIO PSICOSSOCIAL</small></span></div>
+<nav><a href="#inicio">Início</a><a href="#quem-somos">Quem somos</a><a href="#projetos">Projetos</a><a href="#parcerias">Seja parceiro</a><a href="#contato">Contato</a><a class="portal" href="#aluno">Área do aluno</a></nav>
+</div></header>
+<main>
+<div class="mosaic-band"></div>
+<section class="hero" id="inicio"><div class="hero-inner"><div>
+<div class="kicker">Diversidade • Cidadania • Oportunidade</div>
+<h1>Transformando vidas, construindo <span>oportunidades.</span></h1>
+<p>Um espaço de acolhimento, respeito e inclusão, onde cada pessoa importa e cada história faz parte de algo maior.</p>
+<div class="buttons"><a class="btn red" href="#quem-somos">Conheça o Instituto</a><a class="btn outline" href="#parcerias">Seja parceiro</a></div>
+</div><div class="hero-art"><div class="mosaic-strip"></div><img src="logo-instituto-mosaico.jpg" alt="Emblema oficial do Instituto Mosaico Social"></div></div></section>
+<section id="quem-somos"><div class="wrap"><div class="kicker" style="color:#c51d27">Quem somos</div><h2>Um mosaico de pessoas, histórias e possibilidades.</h2><p class="lead">Acreditamos que uma sociedade mais justa se constrói quando todas as pessoas têm espaço, voz, respeito e oportunidade.</p><p>O Instituto Mosaico Social promove acolhimento, cidadania, dignidade e fortalecimento de vínculos por meio do esporte, da educação e do apoio psicossocial. Nossa identidade valoriza a diversidade e reconhece que cada pessoa é uma parte essencial da comunidade.</p></div></section>
+<section class="pillars" id="projetos"><div class="wrap"><div class="kicker">Nossos pilares</div><h2>Oportunidades que conectam pessoas.</h2><p class="lead">Ações para desenvolver potencialidades, fortalecer vínculos e ampliar direitos.</p><div class="cards">
+<div class="card"><div class="ico">🥊</div><h3>Esporte</h3><p>Artes marciais, atividades físicas, convivência, disciplina e autoestima.</p></div>
+<div class="card"><div class="ico">📚</div><h3>Educação</h3><p>Oficinas, formação, capacitação e iniciativas de cidadania.</p></div>
+<div class="card"><div class="ico">💙</div><h3>Apoio psicossocial</h3><p>Acolhimento, escuta e fortalecimento de vínculos com a rede de apoio.</p></div>
+<div class="card"><div class="ico">🧩</div><h3>Diversidade</h3><p>Respeito às diferenças, inclusão e participação de todas as pessoas.</p></div>
+</div></div></section>
+<section class="inclusion"><div class="wrap"><div class="kicker" style="color:#c51d27">Pertencimento</div><h2>Um Instituto para todas as pessoas.</h2><p class="lead">Crianças, jovens, mulheres, pessoas LGBTQIA+, pessoas com deficiência, pessoas negras, idosos e diferentes famílias: cada história merece respeito e oportunidade.</p>
+<div class="groups"><div class="group"><strong>Infâncias e juventudes</strong><p>Convivência, proteção, esporte e desenvolvimento.</p></div><div class="group"><strong>Mulheres</strong><p>Acolhimento, fortalecimento e acesso a oportunidades.</p></div><div class="group"><strong>Diversidade e inclusão</strong><p>Respeito, participação e enfrentamento à discriminação.</p></div></div></div></section>
+<section class="student" id="aluno"><div class="wrap student-grid"><div><div class="kicker" style="color:#946900">Ambiente do aluno</div><h2>Seu espaço no Mosaico.</h2><p class="lead">Uma área individual para acompanhar a participação nas atividades e manter os dados necessários ao atendimento.</p><p>O ambiente está planejado para oferecer cadastro, check-in de presença, anamnese e canal de elogios, críticas e sugestões.</p></div>
+<div class="portal-box"><h3>Área do aluno</h3><div class="portal-row">👤 <div><b>Meu cadastro</b><small>Dados pessoais e contato</small></div></div><div class="portal-row">📅 <div><b>Check-in</b><small>Registro de presença por atividade</small></div></div><div class="portal-row">📝 <div><b>Anamnese</b><small>Informações necessárias para segurança</small></div></div><div class="portal-row">💬 <div><b>Elogios e críticas</b><small>Escuta, avaliação e sugestões</small></div></div><div class="notice">A área está apresentada como prévia. Login, formulários e armazenamento seguro serão implementados em uma etapa própria, com controle de acesso e cuidados com a LGPD.</div></div></div></section>
+<section class="cta" id="parcerias"><div class="wrap"><div class="kicker">Faça parte</div><h2>Vamos construir esse mosaico juntos?</h2><p class="lead">Empresas, escolas, organizações, profissionais, voluntários e apoiadores podem somar forças para ampliar o alcance das ações.</p><div class="buttons"><a class="btn red" href="#contato">Quero ser parceiro</a></div></div></section>
+<section id="contato"><div class="wrap"><div class="kicker" style="color:#c51d27">Contato</div><h2>Converse com o Instituto.</h2><p class="lead">Entre em contato para conhecer os projetos, propor parcerias ou saber como participar.</p><p><b>Instituto Mosaico Social</b><br>Esporte • Educação • Apoio Psicossocial</p><p>Instagram: <b>@instituto.mosaico.social</b></p><p><small>WhatsApp, endereço e demais canais serão inseridos após confirmação dos dados oficiais.</small></p></div></section>
+</main>
+<footer><div class="foot"><div><b>INSTITUTO MOSAICO SOCIAL</b><br><span class="yellow">Esporte • Educação • Apoio Psicossocial</span></div><div>Respeito, dignidade e oportunidade para todas as pessoas.</div></div></footer>
+</body></html>
